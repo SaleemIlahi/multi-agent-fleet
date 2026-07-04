@@ -1,0 +1,23 @@
+{
+  "agent": "assembly_worker",
+  "model": "gpt-4o-mini",
+  "prompt_version": "v1.0",
+  "tokens_in": 120,
+  "tokens_out": 75,
+  "cost_usd": 6.3e-05,
+  "latency_ms": 420,
+  "request": {
+    "system": "Onboarding worker system prompt",
+    "user": "Process: {\"id\": \"REC-002\", \"owner\": \"b.ortiz\", \"deadline\": \"2026-07-20\", \"category\": \"RENEWAL\", \"notes\": \"Annual renewal, no changes.\", \"version\": 1, \"amount\": 5200, \"source_format\": \"feed\", \"source_version_hash\": \"sha256:1d8698839ff3287c18b8eb81feefeb38bed10e2012dedad61d9664de6acd291e\"}"
+  },
+  "response": {
+    "id": "REC-002",
+    "owner": "b.ortiz",
+    "amount": 5200,
+    "category": "RENEWAL",
+    "notes": "Annual renewal, no changes.",
+    "summary": "Onboarding request for b.ortiz with amount 5200."
+  },
+  "response_hash": "sha256:5055d3f6008e61b18ffc45f14c9ed630629f52c2d96af522b6e62c3bed1c5fd7",
+  "delivered_fields_hash": "sha256:5055d3f6008e61b18ffc45f14c9ed630629f52c2d96af522b6e62c3bed1c5fd7"
+}

@@ -1,0 +1,23 @@
+{
+  "agent": "assembly_worker",
+  "model": "gpt-4o-mini",
+  "prompt_version": "v1.0",
+  "tokens_in": 120,
+  "tokens_out": 75,
+  "cost_usd": 6.3e-05,
+  "latency_ms": 420,
+  "request": {
+    "system": "Onboarding worker system prompt",
+    "user": "Process: {\"id\": \"REC-001\", \"owner\": \"a.shah\", \"deadline\": \"2026-07-15\", \"category\": \"ONBOARDING\", \"notes\": \"Standard new-client setup.\", \"version\": 1, \"amount\": 4800, \"source_format\": \"feed\", \"source_version_hash\": \"sha256:ba4328603b8395cd349035cddb866db55ed25508a4cc1bcc5216a54256415155\"}"
+  },
+  "response": {
+    "id": "REC-001",
+    "owner": "a.shah",
+    "amount": 4800,
+    "category": "ONBOARDING",
+    "notes": "Standard new-client setup.",
+    "summary": "Onboarding request for a.shah with amount 4800."
+  },
+  "response_hash": "sha256:d24ec704176458ce4f4028fe610b6847411ae3bb24a5bf6e3c63255713b3e33a",
+  "delivered_fields_hash": "sha256:d24ec704176458ce4f4028fe610b6847411ae3bb24a5bf6e3c63255713b3e33a"
+}

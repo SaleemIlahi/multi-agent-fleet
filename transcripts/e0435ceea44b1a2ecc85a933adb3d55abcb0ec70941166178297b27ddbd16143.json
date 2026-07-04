@@ -1,0 +1,23 @@
+{
+  "agent": "assembly_worker",
+  "model": "gpt-4o-mini",
+  "prompt_version": "v1.0",
+  "tokens_in": 120,
+  "tokens_out": 75,
+  "cost_usd": 6.3e-05,
+  "latency_ms": 420,
+  "request": {
+    "system": "Onboarding worker system prompt",
+    "user": "Process: {\"id\": \"REC-017\", \"owner\": \"q.abate\", \"deadline\": \"2026-07-24\", \"category\": \"REPORT\", \"notes\": \"Initial figures.\", \"version\": 1, \"amount\": 4400, \"source_format\": \"feed\", \"source_version_hash\": \"sha256:16eadfe37f771b78a70368e1535c58caca7d49d1e76a4df5a21f59929a125ffe\", \"status\": \"superseded\", \"reason_code\": \"SUPERSEDED_VERSION\", \"reason_class\": \"B\"}"
+  },
+  "response": {
+    "id": "REC-017",
+    "owner": "q.abate",
+    "amount": 4400,
+    "category": "REPORT",
+    "notes": "Initial figures.",
+    "summary": "Onboarding request for q.abate with amount 4400."
+  },
+  "response_hash": "sha256:e0435ceea44b1a2ecc85a933adb3d55abcb0ec70941166178297b27ddbd16143",
+  "delivered_fields_hash": "sha256:e0435ceea44b1a2ecc85a933adb3d55abcb0ec70941166178297b27ddbd16143"
+}

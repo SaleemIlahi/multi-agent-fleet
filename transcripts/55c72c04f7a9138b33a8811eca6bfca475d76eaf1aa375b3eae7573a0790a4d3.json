@@ -1,0 +1,23 @@
+{
+  "agent": "assembly_worker",
+  "model": "gpt-4o-mini",
+  "prompt_version": "v1.0",
+  "tokens_in": 120,
+  "tokens_out": 75,
+  "cost_usd": 6.3e-05,
+  "latency_ms": 420,
+  "request": {
+    "system": "Onboarding worker system prompt",
+    "user": "Process: {\"id\": \"REC-016\", \"owner\": \"p.larsen\", \"deadline\": \"2026-07-23\", \"amount_field_name\": \"value\", \"amount\": 4750, \"category\": \"RENEWAL\", \"version\": 1, \"notes\": \"Renewal via partner feed.\", \"source_format\": \"eml\", \"source_version_hash\": \"sha256:4c8a4a13bc237e6a174ab0f1f81489c4f200ae036464f70a02a366ec2d9637c3\"}"
+  },
+  "response": {
+    "id": "REC-016",
+    "owner": "p.larsen",
+    "amount": 4750,
+    "category": "RENEWAL",
+    "notes": "Renewal via partner feed.",
+    "summary": "Onboarding request for p.larsen with amount 4750."
+  },
+  "response_hash": "sha256:55c72c04f7a9138b33a8811eca6bfca475d76eaf1aa375b3eae7573a0790a4d3",
+  "delivered_fields_hash": "sha256:55c72c04f7a9138b33a8811eca6bfca475d76eaf1aa375b3eae7573a0790a4d3"
+}

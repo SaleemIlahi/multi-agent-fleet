@@ -1,0 +1,23 @@
+{
+  "agent": "assembly_worker",
+  "model": "gpt-4o-mini",
+  "prompt_version": "v1.0",
+  "tokens_in": 120,
+  "tokens_out": 75,
+  "cost_usd": 6.3e-05,
+  "latency_ms": 420,
+  "request": {
+    "system": "Onboarding worker system prompt",
+    "user": "Process: {\"id\": \"REC-009\", \"owner\": \"i.rossi\", \"deadline\": \"2026-07-30\", \"category\": \"ONBOARDING\", \"notes\": \"Onboarding, signed pack attached.\", \"version\": 1, \"amount\": 4600, \"source_format\": \"feed\", \"source_version_hash\": \"sha256:726acd80e3873e44b349884922853198ceb7c0d1ba37d8695a29659e6770d798\"}"
+  },
+  "response": {
+    "id": "REC-009",
+    "owner": "i.rossi",
+    "amount": 4600,
+    "category": "ONBOARDING",
+    "notes": "Onboarding, signed pack attached.",
+    "summary": "Onboarding request for i.rossi with amount 4600."
+  },
+  "response_hash": "sha256:edb2a3e8501bad5298c89a0b075b20c813ac8b880bcc4731290b254dd87ebe2b",
+  "delivered_fields_hash": "sha256:edb2a3e8501bad5298c89a0b075b20c813ac8b880bcc4731290b254dd87ebe2b"
+}

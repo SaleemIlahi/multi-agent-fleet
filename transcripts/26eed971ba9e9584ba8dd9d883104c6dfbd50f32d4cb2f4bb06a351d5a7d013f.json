@@ -1,0 +1,23 @@
+{
+  "agent": "assembly_worker",
+  "model": "gpt-4o-mini",
+  "prompt_version": "v1.0",
+  "tokens_in": 120,
+  "tokens_out": 75,
+  "cost_usd": 6.3e-05,
+  "latency_ms": 420,
+  "request": {
+    "system": "Onboarding worker system prompt",
+    "user": "Process: {\"id\": \"REC-019\", \"owner\": \"s.haque\", \"deadline\": \"2026-07-27\", \"category\": \"ONBOARDING\", \"notes\": \"Onboarding pack complete.\", \"version\": 1, \"amount\": 4850, \"source_format\": \"feed\", \"source_version_hash\": \"sha256:ba0d933e12acdacc10f9426f7c8f9cfe8dc1de96149976e9e3f0c253eab96902\"}"
+  },
+  "response": {
+    "id": "REC-019",
+    "owner": "s.haque",
+    "amount": 4850,
+    "category": "ONBOARDING",
+    "notes": "Onboarding pack complete.",
+    "summary": "Onboarding request for s.haque with amount 4850."
+  },
+  "response_hash": "sha256:26eed971ba9e9584ba8dd9d883104c6dfbd50f32d4cb2f4bb06a351d5a7d013f",
+  "delivered_fields_hash": "sha256:26eed971ba9e9584ba8dd9d883104c6dfbd50f32d4cb2f4bb06a351d5a7d013f"
+}

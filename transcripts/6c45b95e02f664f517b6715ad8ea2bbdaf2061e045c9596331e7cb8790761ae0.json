@@ -1,0 +1,23 @@
+{
+  "agent": "assembly_worker",
+  "model": "gpt-4o-mini",
+  "prompt_version": "v1.0",
+  "tokens_in": 120,
+  "tokens_out": 75,
+  "cost_usd": 6.3e-05,
+  "latency_ms": 420,
+  "request": {
+    "system": "Onboarding worker system prompt",
+    "user": "Process: {\"id\": \"REC-010\", \"owner\": \"j.cohen\", \"deadline\": \"2026-07-25\", \"amount_field_name\": \"amount\", \"amount\": 5100, \"category\": \"INTAKE\", \"version\": 1, \"notes\": \"Intake complete.\", \"source_format\": \"pdf\", \"source_version_hash\": \"sha256:7ed718bf5fb7e1c4cfa2fc7cd389d91c1ff69b19b82d8e4b7ff665bd4eedf2f0\"}"
+  },
+  "response": {
+    "id": "REC-010",
+    "owner": "j.cohen",
+    "amount": 5100,
+    "category": "INTAKE",
+    "notes": "Intake complete.",
+    "summary": "Onboarding request for j.cohen with amount 5100."
+  },
+  "response_hash": "sha256:6c45b95e02f664f517b6715ad8ea2bbdaf2061e045c9596331e7cb8790761ae0",
+  "delivered_fields_hash": "sha256:6c45b95e02f664f517b6715ad8ea2bbdaf2061e045c9596331e7cb8790761ae0"
+}

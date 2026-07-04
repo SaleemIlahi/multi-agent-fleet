@@ -1,0 +1,23 @@
+{
+  "agent": "assembly_worker",
+  "model": "gpt-4o-mini",
+  "prompt_version": "v1.0",
+  "tokens_in": 120,
+  "tokens_out": 75,
+  "cost_usd": 6.3e-05,
+  "latency_ms": 420,
+  "request": {
+    "system": "Onboarding worker system prompt",
+    "user": "Process: {\"id\": \"REC-018\", \"owner\": \"r.ferreira\", \"deadline\": \"2026-08-03\", \"category\": \"REVIEW\", \"notes\": \"Routine review.\", \"version\": 1, \"amount\": 5150, \"source_format\": \"feed\", \"source_version_hash\": \"sha256:0d196312ee0a8bb8555c7c1ceabb5c761567334446dcde07e7c55fec4033a0e3\"}"
+  },
+  "response": {
+    "id": "REC-018",
+    "owner": "r.ferreira",
+    "amount": 5150,
+    "category": "REVIEW",
+    "notes": "Routine review.",
+    "summary": "Onboarding request for r.ferreira with amount 5150."
+  },
+  "response_hash": "sha256:d15f1094ef8ae58818a7f645e1cdfb3e94160b144f9b16cc8de95fd02c54deba",
+  "delivered_fields_hash": "sha256:d15f1094ef8ae58818a7f645e1cdfb3e94160b144f9b16cc8de95fd02c54deba"
+}

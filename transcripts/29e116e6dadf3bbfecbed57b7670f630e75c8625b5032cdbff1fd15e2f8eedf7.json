@@ -1,0 +1,23 @@
+{
+  "agent": "assembly_worker",
+  "model": "gpt-4o-mini",
+  "prompt_version": "v1.0",
+  "tokens_in": 120,
+  "tokens_out": 75,
+  "cost_usd": 6.3e-05,
+  "latency_ms": 420,
+  "request": {
+    "system": "Onboarding worker system prompt",
+    "user": "Process: {\"id\": \"REC-005\", \"owner\": \"e.moreau\", \"deadline\": \"2026-07-28\", \"category\": \"INTAKE\", \"notes\": \"New intake, complete docs.\", \"version\": 1, \"amount\": 4500, \"source_format\": \"feed\", \"source_version_hash\": \"sha256:a033065af131139bf36b5d1dd3d582f0f0038e4a32b59417a4a9e2d6688b348f\"}"
+  },
+  "response": {
+    "id": "REC-005",
+    "owner": "e.moreau",
+    "amount": 4500,
+    "category": "INTAKE",
+    "notes": "New intake, complete docs.",
+    "summary": "Onboarding request for e.moreau with amount 4500."
+  },
+  "response_hash": "sha256:29e116e6dadf3bbfecbed57b7670f630e75c8625b5032cdbff1fd15e2f8eedf7",
+  "delivered_fields_hash": "sha256:29e116e6dadf3bbfecbed57b7670f630e75c8625b5032cdbff1fd15e2f8eedf7"
+}

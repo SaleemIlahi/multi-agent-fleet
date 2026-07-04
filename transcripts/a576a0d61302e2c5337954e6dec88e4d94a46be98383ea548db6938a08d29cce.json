@@ -1,0 +1,23 @@
+{
+  "agent": "assembly_worker",
+  "model": "gpt-4o-mini",
+  "prompt_version": "v1.0",
+  "tokens_in": 120,
+  "tokens_out": 75,
+  "cost_usd": 6.3e-05,
+  "latency_ms": 420,
+  "request": {
+    "system": "Onboarding worker system prompt",
+    "user": "Process: {\"id\": \"REC-020\", \"owner\": \"t.novak\", \"deadline\": \"2026-08-02\", \"category\": \"REPORT\", \"notes\": \"Monthly figures.\", \"version\": 1, \"amount\": 5250, \"source_format\": \"feed\", \"source_version_hash\": \"sha256:b021587acd03501f75b2bcd6ee5e9c1f8754ea75adc07868355d9786b1a260ba\"}"
+  },
+  "response": {
+    "id": "REC-020",
+    "owner": "t.novak",
+    "amount": 5250,
+    "category": "REPORT",
+    "notes": "Monthly figures.",
+    "summary": "Onboarding request for t.novak with amount 5250."
+  },
+  "response_hash": "sha256:a576a0d61302e2c5337954e6dec88e4d94a46be98383ea548db6938a08d29cce",
+  "delivered_fields_hash": "sha256:a576a0d61302e2c5337954e6dec88e4d94a46be98383ea548db6938a08d29cce"
+}

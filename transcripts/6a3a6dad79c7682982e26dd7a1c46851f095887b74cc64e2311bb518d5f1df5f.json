@@ -1,0 +1,23 @@
+{
+  "agent": "assembly_worker",
+  "model": "gpt-4o-mini",
+  "prompt_version": "v1.0",
+  "tokens_in": 120,
+  "tokens_out": 75,
+  "cost_usd": 6.3e-05,
+  "latency_ms": 420,
+  "request": {
+    "system": "Onboarding worker system prompt",
+    "user": "Process: {\"id\": \"REC-006\", \"owner\": \"f.haddad\", \"deadline\": \"2026-07-18\", \"amount_field_name\": \"amount\", \"amount\": 5300, \"category\": \"RENEWAL\", \"version\": 1, \"notes\": \"Renewal with minor scope bump.\", \"source_format\": \"eml\", \"source_version_hash\": \"sha256:546cf7b76e36228f145171a06920a008c822eff337912da2d65116a6ba487bc6\"}"
+  },
+  "response": {
+    "id": "REC-006",
+    "owner": "f.haddad",
+    "amount": 5300,
+    "category": "RENEWAL",
+    "notes": "Renewal with minor scope bump.",
+    "summary": "Onboarding request for f.haddad with amount 5300."
+  },
+  "response_hash": "sha256:6a3a6dad79c7682982e26dd7a1c46851f095887b74cc64e2311bb518d5f1df5f",
+  "delivered_fields_hash": "sha256:6a3a6dad79c7682982e26dd7a1c46851f095887b74cc64e2311bb518d5f1df5f"
+}

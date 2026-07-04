@@ -1,0 +1,23 @@
+{
+  "agent": "assembly_worker",
+  "model": "gpt-4o-mini",
+  "prompt_version": "v1.0",
+  "tokens_in": 120,
+  "tokens_out": 75,
+  "cost_usd": 6.3e-05,
+  "latency_ms": 420,
+  "request": {
+    "system": "Onboarding worker system prompt",
+    "user": "Process: {\"id\": \"REC-008\", \"owner\": \"h.iqbal\", \"deadline\": \"2026-08-05\", \"category\": \"REPORT\", \"notes\": \"Routine report.\", \"version\": 1, \"amount\": 5000, \"source_format\": \"feed\", \"source_version_hash\": \"sha256:3687cf2a80566e98bbb5d95d12dd82948850b660c97bc67160d408ba575ed072\"}"
+  },
+  "response": {
+    "id": "REC-008",
+    "owner": "h.iqbal",
+    "amount": 5000,
+    "category": "REPORT",
+    "notes": "Routine report.",
+    "summary": "Onboarding request for h.iqbal with amount 5000."
+  },
+  "response_hash": "sha256:4db9f0d7d6c6926cc2d59f5fb91f0126784dba1812421fb0ebde492534e5b21f",
+  "delivered_fields_hash": "sha256:4db9f0d7d6c6926cc2d59f5fb91f0126784dba1812421fb0ebde492534e5b21f"
+}

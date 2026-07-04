@@ -1,0 +1,24 @@
+{
+  "agent": "assembly_worker",
+  "model": "gpt-4o-mini",
+  "prompt_version": "v1.0",
+  "tokens_in": 130,
+  "tokens_out": 85,
+  "cost_usd": 7e-05,
+  "latency_ms": 510,
+  "request": {
+    "system": "Onboarding worker",
+    "user": "Process: {\"id\": \"REC-015\", \"owner\": \"o.varga\", \"deadline\": \"2026-07-26\", \"amount_field_name\": \"amount\", \"amount\": 5000, \"category\": \"INTAKE\", \"version\": 1, \"notes\": \"Category says INTAKE but body describes a renewal AND a report; figures inconsistent.\", \"source_format\": \"pdf\", \"source_version_hash\": \"sha256:8ad9cfcac33828cdc242c2500b5ff96e4824a08d676e46cc374a9a037f983303\"}"
+  },
+  "response": {
+    "id": "REC-015",
+    "owner": "o.varga",
+    "amount": 5000,
+    "category": "INTAKE",
+    "notes": "Category says INTAKE but body describes a renewal AND a report; figures inconsistent.",
+    "low_confidence": true,
+    "summary": "Inconsistent body notes; unable to confidently determine category."
+  },
+  "response_hash": "sha256:f3ee443494c4e37bf4aefce2e0fcca606f08493062b4c2f6ec6ad25e78be4a4c",
+  "delivered_fields_hash": "sha256:f3ee443494c4e37bf4aefce2e0fcca606f08493062b4c2f6ec6ad25e78be4a4c"
+}

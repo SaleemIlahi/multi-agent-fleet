@@ -1,0 +1,23 @@
+{
+  "agent": "assembly_worker",
+  "model": "gpt-4o-mini",
+  "prompt_version": "v1.0",
+  "tokens_in": 120,
+  "tokens_out": 75,
+  "cost_usd": 6.3e-05,
+  "latency_ms": 420,
+  "request": {
+    "system": "Onboarding worker system prompt",
+    "user": "Process: {\"id\": \"REC-004\", \"owner\": \"d.kapoor\", \"deadline\": \"2026-08-01\", \"category\": \"REPORT\", \"notes\": \"Monthly report bundle.\", \"version\": 1, \"amount\": 6100, \"source_format\": \"feed\", \"source_version_hash\": \"sha256:7251ac18d9bc7448336f814d7b6ae1a41d54454002388e85ce9db62e4fedd455\"}"
+  },
+  "response": {
+    "id": "REC-004",
+    "owner": "d.kapoor",
+    "amount": 6100,
+    "category": "REPORT",
+    "notes": "Monthly report bundle.",
+    "summary": "Onboarding request for d.kapoor with amount 6100."
+  },
+  "response_hash": "sha256:e052712f42046ef8e4f761508311630362b2586ebe5ee2288ad71bbe3a6aa86c",
+  "delivered_fields_hash": "sha256:e052712f42046ef8e4f761508311630362b2586ebe5ee2288ad71bbe3a6aa86c"
+}
